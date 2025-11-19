@@ -1,0 +1,75 @@
+#game{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(86, 253, 198);
+    margin: auto;
+    align-content: center;
+}
+#button{
+    width: 300px;
+    height: 300px;
+    position: relative;
+    background-image: url("Sprite-0001.webp");
+    background-size:contain;
+    margin: auto;
+    image-rendering: pixelated;
+    font-family: 'Pixel', sans-serif;
+    align-content: center;
+}
+
+#autoClickerButton{
+    width: 150px;
+    height: 112px;
+    position: relative;
+    background-image: url('autobuttn.png');
+    background-size:contain;
+    bottom: -250px;
+    margin: auto;
+    font-family: 'Pixel', sans-serif;
+    image-rendering: pixelated;
+}
+
+@font-face {
+    font-family: 'Pixel'; /* Choose a name for your font */
+    src: url('PixelatedEleganceRegular-ovyAA.ttf') format('truetype');
+}
+
+#score{
+
+    font-size: 100px;
+    position: relative;
+    margin: auto;
+    text-align: center;
+    top: -10vh;
+    font-family: 'Pixel', sans-serif;
+}
+
+#autoClickerPrice{
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+    margin: auto;
+    text-align: center;
+}
+
+.clicked_animation{
+    animation: click 0.1s;
+}
+
+@keyframes click{
+    0%{scale: 100%;}
+    50%{scale: 110%;}
+    100%{scale: 100%;}
+}
+
+h3{
+    text-align: center;
+    position: relative;
+    top: 10px;
+}
+
+h2{
+    font-size: 75px;
+    position: relative;
+    left: 25px;
+}
